@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://ct6wokw22tv5v"]
+
+[ext_resource type="Texture2D" uid="uid://bh7w607ifq7vl" path="res://assets/assets/white_sq.png" id="1_im0tn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xfwl5"]
+size = Vector2(64, 64)
+
+[node name="Block" type="Sprite2D"]
+texture = ExtResource("1_im0tn")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+modulate = Color(0.036398422, 0.017185664, 0.01952889, 1)
+self_modulate = Color(0.015686275, 0.003921569, 0, 1)
+shape = SubResource("RectangleShape2D_xfwl5")

@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhansq2yqt6bb"]
+
+[ext_resource type="Texture2D" uid="uid://bh7w607ifq7vl" path="res://assets/assets/white_sq.png" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://ct6wokw22tv5v" path="res://scenes/block.tscn" id="2_yqjtg"]
+
+[node name="Game" type="Node2D"]
+
+[node name="Environtment" type="Node2D" parent="."]
+
+[node name="WhiteSq" type="Sprite2D" parent="Environtment"]
+self_modulate = Color(0.98039216, 0.90588236, 0.9647059, 1)
+position = Vector2(577, 380)
+scale = Vector2(26.562502, 20.015623)
+texture = ExtResource("1_uwrxv")
+
+[node name="Block" parent="Environtment" instance=ExtResource("2_yqjtg")]
+self_modulate = Color(0.03137255, 0.105882354, 0.03137255, 1)
+position = Vector2(225, 199)
+
+[node name="Block3" parent="Environtment" instance=ExtResource("2_yqjtg")]
+self_modulate = Color(0.03137255, 0.105882354, 0.03137255, 1)
+position = Vector2(226, 492)
+
+[node name="Block4" parent="Environtment" instance=ExtResource("2_yqjtg")]
+self_modulate = Color(0.03137255, 0.105882354, 0.03137255, 1)
+position = Vector2(833, 489)
+
+[node name="Block2" parent="Environtment" instance=ExtResource("2_yqjtg")]
+self_modulate = Color(0.03137255, 0.105882354, 0.03137255, 1)
+position = Vector2(832, 191)
